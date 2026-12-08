@@ -1,0 +1,29 @@
+{
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "동국대학교 대학원 · 명진관 이야기공방",
+  "short_name": "동국 전공게임",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#4E301C",
+  "theme_color": "#5D3A1A",
+  "icons": [
+    {
+      "src": "./campus-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./campus-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

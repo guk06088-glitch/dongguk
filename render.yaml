@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: dongguk-guk06088-multiplayer
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: node --check server.cjs
+    startCommand: node server.cjs
+    healthCheckPath: /healthz
